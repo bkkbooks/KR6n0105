@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0105/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百法明門論贅言
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X48/X48n0804.xml
+    old_id: X48n0804
+hash: sha256:73210ff6f175663f8c2a85f188c2bd64cf7dd4696d8a87dc38f1abdc857cdf7d

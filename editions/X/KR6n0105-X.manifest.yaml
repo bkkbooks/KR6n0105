@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6n0105/X/v1
+canonical_location: https://kanripo.org/bkk/KR6n0105/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百法明門論贅言
+  identifiers:
+    krp: KR6n0105
+    cbeta: X48n0804
+    cbeta_old_id: X48n0804
+    authorityid: CA0000145
+    json_key: X0804
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X48/X48n0804.xml
+    old_id: X48n0804
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0105_000-X.yaml, hash: 'sha256:73210ff6f175663f8c2a85f188c2bd64cf7dd4696d8a87dc38f1abdc857cdf7d'}
+  - {seq: 1, filename: KR6n0105_001-X.yaml, hash: 'sha256:69ee9c558fc1d6ff8fc045167a618ba72e6c1f5cd4a9984383ee0ae554aebc49'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0105_000-X.markers.yaml, hash: 'sha256:daa18e1b33cb088276a4eeb445f7d6536bec6d25b8f98674caca65bdf11318e6'}
+  - {seq: 1, role: markers, filename: assets/KR6n0105_001-X.markers.yaml, hash: 'sha256:a444b3b64f58a144c07129d3f57968f23fd3d7fbe61058f5a55231f0b449727a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0105_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16391
+  label: 大乘百法明門論本地分中略錄名數贅言
+  type: juan
+  level: 1
+hash: sha256:fc0807690093fc12bf5a08011724551f3cf727668d086eb1bed3224b2f117593

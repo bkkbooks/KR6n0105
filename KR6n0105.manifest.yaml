@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0105_000.yaml, hash: 'sha256:73210ff6f175663f8c2a85f188c2bd64cf7dd4696d8a87dc38f1abdc857cdf7d'}
-  - {seq: 1, filename: KR6n0105_001.yaml, hash: 'sha256:a12912719a3286b92d3fac7bc001b8abb19c282c210e8029acab9f5be08f3575'}
+  - {seq: 1, filename: KR6n0105_001.yaml, hash: 'sha256:69ee9c558fc1d6ff8fc045167a618ba72e6c1f5cd4a9984383ee0ae554aebc49'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6n0105_001.markers.yaml, hash: 'sha256:bf16d6f8b576fd99b57aab5c1a58a3146c0779ba15afb279c820bf7661964282'}
+  - {seq: 0, role: markers, filename: assets/KR6n0105_000.markers.yaml, hash: 'sha256:8020935f457e675370861850eb3d2539af9431428e65ca6883058beae472849d'}
+  - {seq: 1, role: markers, filename: assets/KR6n0105_001.markers.yaml, hash: 'sha256:652522c65bdbf7a7815b1f058cd255bdcea23ec234d93149adda3e757853849b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 大乘百法明門論本地分中略錄名數贅言
   type: juan
   level: 1
-hash: sha256:bd7cedbf64824435a997c946dea2be889ff4330850582bec692963c84d2be911
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6586c7084bf95905c9f53c54cdd24f4bf94e23cb0ad9d6c89c72170203b1eec4

@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0105/v1
 canonical_location: https://kanripo.org/bkk/KR6n0105/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 百法明門論贅言
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0105_000.yaml, hash: 'sha256:73210ff6f175663f8c2a85f188c2bd64cf7dd4696d8a87dc38f1abdc857cdf7d'}
-  - {seq: 1, filename: KR6n0105_001.yaml, hash: 'sha256:69ee9c558fc1d6ff8fc045167a618ba72e6c1f5cd4a9984383ee0ae554aebc49'}
+  - {seq: 1, filename: KR6n0105_001.yaml, hash: 'sha256:dedd907a951ce26ddb4bf5ed569e89811f7a0196c63c1eb28c967f3a2874012d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0105_000.markers.yaml, hash: 'sha256:8020935f457e675370861850eb3d2539af9431428e65ca6883058beae472849d'}
-  - {seq: 1, role: markers, filename: assets/KR6n0105_001.markers.yaml, hash: 'sha256:652522c65bdbf7a7815b1f058cd255bdcea23ec234d93149adda3e757853849b'}
+  - {seq: 1, role: markers, filename: assets/KR6n0105_001.markers.yaml, hash: 'sha256:5f74b88663cb6e25d4fdab4c0549256bb121f6dd9923f14bc4cf3f2f275893fa'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大乘百法明門論本地分中略錄名數贅言
   type: juan
   level: 1
-hash: sha256:6586c7084bf95905c9f53c54cdd24f4bf94e23cb0ad9d6c89c72170203b1eec4
+hash: sha256:f655ef8c79ee645bdf7061b12db1df6410487bc2c411061daab4827642331bee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
